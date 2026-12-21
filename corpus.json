@@ -1,0 +1,11 @@
+{
+  "path": "comoros/ngazidja/acts",
+  "corpus": "km/ngazidja/acts",
+  "name": "Ngazidja (Grande Comore), Comoros: texts of the autonomous island",
+  "language": "fr",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "history_from": "2002-04-07",
+  "coverage": "the Loi fondamentale (basic law) of the autonomous island of Ngazidja (Grande Comore) of 2002-04-07, one file per article, from a secondary copy (comores-droit.com)",
+  "record_note": "Secondary copies, marked Source-copy in each commit; for anything that matters, read the original."
+}
