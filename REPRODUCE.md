@@ -1,0 +1,3 @@
+# How this repository was made
+
+Built by Lexifina's kmfleet scripts (the Comoros fleet). The island's texts are read from the secondary copy named in each commit (Internet Archive capture of http://www.comores-droit.com/wp-content/dossier/constitutions/ConstitutiondeNgazidja.pdf), marked Source-copy and Source-status: secondary copy. km_layout.py splits each text into one file per article; publish.py writes one commit per version in date order, dated 12:00 Indian/Comoro on the day it took effect (In-force:, with In-force-evidence: saying where that day comes from), then documentation commits (README, LICENSE, corpus.json). Corrections are later commits, never rewrites. For anything that matters, read the original.
